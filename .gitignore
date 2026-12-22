@@ -1,0 +1,7 @@
+node_modules
+.DS_Store
+*-look.png
+*-crop-*.png
+*.tgz
+.vercel
+.env*

@@ -1,0 +1,21 @@
+{
+  "name": "voynich-plants",
+  "version": "0.1.0",
+  "description": "A pen and brush for drawing plants in the style of the Voynich manuscript, with code. Comes with a skill for coding agents.",
+  "keywords": ["voynich", "botanical", "illustration", "generative-art", "svg", "drawing", "brush", "ink", "plants", "agent-skill"],
+  "license": "MIT",
+  "author": "Clinton",
+  "repository": { "type": "git", "url": "git+https://github.com/Clinton-Fola/voynich-plants.git" },
+  "homepage": "https://voynich-plants.vercel.app",
+  "type": "module",
+  "sideEffects": false,
+  "engines": { "node": ">=20.6" },
+  "exports": { ".": "./src/index.mjs", "./*": "./src/*" },
+  "bin": { "voynich-plants": "bin/voynich-plants.mjs" },
+  "files": ["src", "bin", "skills", "ARTWORK.md", "CREDITS.md"],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "site": "python3 -m http.server 8000"
+  },
+  "publishConfig": { "access": "public" }
+}
