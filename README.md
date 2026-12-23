@@ -30,9 +30,11 @@ It needs [Node.js](https://nodejs.org) 20.6 or later, and a browser like Chrome 
 
 ![Hibiscus, sunflower, prickly pear, tomato, lavender, strawberry, monstera and wheelwort](media/plants.jpg)
 
-Coding agents drew these eight with the skill. Seven are real plants and the last one, wheelwort, is made up. The code for each is in [`examples`](examples), and you can use it however you like. To draw one, run:
+Coding agents drew these eight with the skill. Seven are real plants and the last one, wheelwort, is made up. The code for each is in [`examples`](examples), and you can use it however you like. To draw one, copy this repo to your computer and run the command on its file:
 
 ```bash
+git clone https://github.com/Clinton-Fola/voynich-plants
+cd voynich-plants
 npx voynich-plants examples/hibiscus.mjs
 ```
 
@@ -77,7 +79,7 @@ const drawing = drawIn(document.querySelector('#plant'), plant);
 drawing.play(); // draw it again
 ```
 
-All the functions are in the [docs](https://voynich-plants.vercel.app/docs.html) and in the skill's [drawing guide](skills/voynich-plants/references/drawing.md).
+The [docs](https://voynich-plants.vercel.app/docs.html) cover the main functions. The skill's [drawing guide](skills/voynich-plants/references/drawing.md) lists all of them.
 
 ## What's in here
 

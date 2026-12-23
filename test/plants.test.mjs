@@ -39,3 +39,10 @@ test('the skill is well formed and only mentions functions that exist', () => {
   for (const m of guide.matchAll(/\bs\.(\w+)\(/g)) assert.ok(m[1] in V.Sheet.prototype, m[1]);
   for (const f of ['references/drawing.md', 'examples/poppy.mjs']) { assert.ok(skill.includes(f)); read('skills/voynich-plants/' + f); }
 });
+test('the skill runs the same version as this package', () => {
+  const pins = [...read('skills/voynich-plants/SKILL.md').matchAll(/npx -y voynich-plants(\S*)/g)]; assert.ok(pins.length);
+  for (const [, v] of pins) assert.equal(v, '@' + JSON.parse(read('package.json')).version);
+});
+test('a title can hold any characters', () => {
+  assert.match(new V.Sheet({ w: 10, h: 10, title: 'Salt & <Pepper>' }).svg(), /<title>Salt &amp; &lt;Pepper><\/title>/);
+});

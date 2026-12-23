@@ -1,6 +1,6 @@
 {
   "name": "voynich-plants",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A pen and brush for drawing plants in the style of the Voynich manuscript, with code. Comes with a skill for coding agents.",
   "keywords": ["voynich", "botanical", "illustration", "generative-art", "svg", "drawing", "brush", "ink", "plants", "agent-skill"],
   "license": "MIT",
@@ -14,8 +14,7 @@
   "bin": { "voynich-plants": "bin/voynich-plants.mjs" },
   "files": ["src", "bin", "skills", "ARTWORK.md", "CREDITS.md"],
   "scripts": {
-    "test": "node --test test/*.test.mjs",
-    "site": "python3 -m http.server 8000"
+    "test": "node --test test/*.test.mjs"
   },
   "publishConfig": { "access": "public" }
 }

@@ -1,5 +1,5 @@
 // A small quill-and-wash engine for drawing plants in the manner of the plant pages of the Voynich manuscript.
-// Every plant is authored by hand as control points (see examples/); this file only turns those
+// A plant is written as control points (see examples/ on GitHub). This file only turns those
 // marks into ink, paper and paint the way a scribe's pen and brush would leave them.
 
 // mulberry32 by Tommy Ettinger (public domain): the same seed always gives the same drawing
@@ -294,7 +294,7 @@ export class Sheet {
 </filter>`;
     const vb = o.viewBox ?? `0 0 ${this.w} ${this.h}`, [vw, vh] = vb.split(' ').slice(2).map(Number);
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb}" width="${o.viewBox ? vw : this.w}" height="${o.viewBox ? vh : this.h}">
-<title>${this.title}</title>
+<title>${String(this.title).replace(/&/g, '&amp;').replace(/</g, '&lt;')}</title>
 <defs>${filters}${this.defs.join('')}</defs>
 <g${o.transform ? ` transform="${o.transform}"` : ''}>
 ${[...this.levels.keys()].sort((a, b) => a - b).map((z) => { const L = this.levels.get(z), g = (a, x) => a.length ? `<g${x}>${a.join('')}</g>` : '';

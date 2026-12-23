@@ -2,6 +2,6 @@
 
 Copyright (c) 2026 Clinton. All rights reserved.
 
-This covers `examples/bellstalk.mjs`, `examples/foxglove.mjs`, the plants they draw, and the pictures of them in `media/`. They are not under the MIT licence. You're welcome to read the files, run them and learn how the plants are built. Please don't republish, sell or reuse the plants themselves.
+This covers Bellstalk and the foxglove: the code that draws them (`examples/bellstalk.mjs` and `examples/foxglove.mjs` in the [GitHub repo](https://github.com/Clinton-Fola/voynich-plants)), the drawings, and every picture of them in the repo and on the website, including the icon and the share image. They are not under the MIT licence. You're welcome to read the files, run them and learn how the plants are built. Please don't republish, sell or reuse the plants themselves.
 
 Everything you draw with the engine is yours.

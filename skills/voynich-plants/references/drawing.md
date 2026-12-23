@@ -128,7 +128,7 @@ To turn a front view toward one side, squash it: scale every point's y around th
 
 **Thorns, hairs, seeds, tendrils.** These are often what makes the plant recognisable. Hairs are short lines, `w: .5` to `.8`. A tendril is one curling line through a spiral of points.
 
-**Holes in leaves (monstera).** Draw the leaf, then each hole on the same layer: `s.paperFill(hole)` and `s.outline(hole, 1.2)`. The hole shows cream paper, so keep other parts from passing behind it. Slits work better as part of the leaf's own outline.
+**Holes in leaves (monstera).** Draw the leaf, then each hole on the same layer: `s.paperFill(hole)` and `s.outline(hole, { w: 1.2 })`. The hole shows cream paper, so keep other parts from passing behind it. Slits work better as part of the leaf's own outline.
 
 **Climbing and aerial roots.** Draw them before the stem, so it covers their flat ends. If the top of a stem shows, cover it with a young leaf or a bud.
 

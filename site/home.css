@@ -29,7 +29,7 @@ h1{font-size:48px;line-height:52px;letter-spacing:-.04em}
 #how .sheet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:16px;padding:16px}
 #leaf{height:540px;padding:20px 0;display:grid;grid-template:100%/100%;place-items:center}#leaf>div{height:100%;max-width:min(100%,440px)}#leaf>div[data-wide]{height:auto;width:100%}#leaf>div[hidden]{display:none}#leaf>div svg{overflow:visible}#leaf .pts{transition:opacity .25s}
 ol{position:relative;list-style:none;padding:0}li button{position:relative;display:block;width:100%;height:68px;padding:0 16px;border-radius:12px;text-align:left;color:var(--ink-2);transition:color .2s}
-li span{display:block;font-size:15px;line-height:20px;font-weight:500}code{font:400 12px/20px "JetBrains Mono",ui-monospace,monospace}li code{display:block;margin-top:4px;color:var(--ink-3);white-space:nowrap;transition:color .2s}
+li span{display:block;font-size:15px;line-height:20px;font-weight:500}code{font:400 12px/20px "JetBrains Mono",ui-monospace,monospace}li code{display:block;margin-top:4px;color:var(--ink-2);white-space:nowrap;transition:color .2s}
 li.on button{color:var(--ink)}li.on code{color:var(--ink-2)}
 .glow{position:absolute;inset:0 0 auto;height:68px;border-radius:12px;background:var(--fill);transition:transform .28s var(--spring)}
 .scrub{display:flex;align-items:center;gap:8px;padding:8px 16px 4px 8px}.scrub>button{flex:none;width:40px;height:40px;padding:0}

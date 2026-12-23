@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found, Voynich Plants</title>
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f9f9fa">
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/site/site.css"><style>
+main{min-height:calc(100svh - 72px);display:grid;place-content:center;justify-items:center;text-align:center;padding:0 24px 72px}#plant{width:min(340px,80vw);aspect-ratio:1}h1{font-size:28px;line-height:36px;letter-spacing:-.025em;margin-top:16px}main p{color:var(--ink-2);margin:4px 0 24px}
+</style>
+<nav class="wrap"><a class="brand" href="/"><img src="/favicon.svg" alt="">Voynich Plants</a><a class="quiet" href="/docs.html">Docs</a><a class="quiet" data-icon href="https://github.com/Clinton-Fola/voynich-plants" aria-label="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.580 0 0 3.580 0 8c0 3.540 2.290 6.530 5.470 7.590.4.070.550-.170.550-.380 0-.190-.010-.820-.010-1.490-2.010.370-2.530-.490-2.690-.940-.090-.230-.480-.940-.820-1.130-.280-.150-.680-.520-.010-.530.630-.010 1.080.580 1.230.820.720 1.210 1.870.870 2.330.660.070-.520.280-.870.510-1.070-1.780-.2-3.640-.890-3.640-3.950 0-.870.310-1.590.820-2.150-.080-.2-.360-1.020.080-2.120 0 0 .670-.210 2.200.820.640-.180 1.320-.270 2-.270s1.360.090 2 .270c1.530-1.040 2.200-.820 2.200-.820.440 1.100.160 1.920.080 2.120.510.560.820 1.270.820 2.150 0 3.070-1.870 3.750-3.650 3.950.290.250.540.730.540 1.480 0 1.070-.010 1.930-.010 2.200 0 .210.150.460.550.380A8.010 8.010 0 0 0 16 8c0-4.420-3.580-8-8-8z"/></svg></a></nav>
+<main><div id="plant" class="d" role="img" aria-label="A flower that has flopped over and dropped a petal"></div><h1>Page not found</h1><p>The link may be old or mistyped.</p><a class="btn k" href="/">Go to the home page</a></main>
+<script type="module">
+import { drawIn } from '/src/animate.mjs'; import { tube, leaf, blob, root, scallop } from '/src/shapes.mjs'; import { C } from '/src/palette.mjs';
+drawIn(document.querySelector('#plant'), (Pen) => {
+  const s = new Pen({ w: 340, h: 340, seed: 12 });
+  for (const p of [[[130, 290], [104, 302], [84, 326]], [[136, 292], [140, 312], [130, 332]], [[142, 290], [168, 300], [186, 324]]]) s.part(root(p, 9, 1.4), C.tan);
+  s.part(leaf([134, 236], [54, 262], { width: 20, bend: -.22 }), C.teal);
+  s.part(leaf([133, 190], [206, 224], { width: 19, bend: -.24 }), C.sap);
+  s.part(tube([[137, 294], [130, 210], [142, 110], [190, 56], [238, 78], [246, 132]], 13, 7), C.sapDeep);
+  // the flower hangs from the end of the stem, with a gap where one petal was
+  for (const [x, y, k] of [[214, 176, C.red], [280, 172, C.red], [228, 206, C.red]]) s.part(leaf([247, 142], [x + (x - 247) * .25, y + 18], { width: 17, peak: .62 }), k);
+  const cup = blob([247, 144], 19, 17, { seed: 5 }); s.part(scallop([...cup, cup[0]], 3), C.ochre);
+  s.part(leaf([246, 322], [312, 312], { width: 15, peak: .6, bend: .1 }), C.red);
+  return s;
+}, { time: { start: .1, ink: 1.8, paint: 1.1 } });
+</script></html>

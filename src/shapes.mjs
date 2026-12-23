@@ -73,8 +73,6 @@ export function root(pts, w0, w1 = .8) {
   return { spine, outline: [...l, ...r.reverse()], half: W };
 }
 
-export const ptAt = (poly, t) => along(poly, t);
-
 // ---------- leaf templates: base at (0,0), tip at (1,0); y is a fraction of the length ----------
 // a spoon or paddle: a narrow neck opening into a rounded, slightly lopsided blade
 export const PADDLE = [[0, .02], [.14, .045], [.26, .1], [.38, .2], [.52, .29], [.68, .33], [.83, .29], [.95, .18], [1, .04], [.98, -.1], [.9, -.22], [.76, -.29], [.6, -.28], [.44, -.2], [.3, -.11], [.16, -.045], [0, -.02]];
