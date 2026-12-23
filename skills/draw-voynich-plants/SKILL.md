@@ -1,5 +1,5 @@
 ---
-name: voynich-plants
+name: draw-voynich-plants
 description: Draw a plant in the style of the Voynich manuscript, in pen and paint, as an SVG, a PNG and a web page where the plant draws itself. Use when someone asks for a plant, flower, leaf, tree, herb or botanical drawing in the Voynich style, in an old manuscript style, or with voynich-plants, whether the plant is real ("draw a hibiscus") or made up ("invent a plant with bell flowers").
 license: MIT
 compatibility: Needs Node 20.6 or later. Pictures need Chrome, Edge, Brave or Chromium on the computer.

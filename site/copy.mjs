@@ -2,7 +2,7 @@
 for (const b of document.querySelectorAll('.cmd, .code button, .ask button')) { let t; b.onclick = async () => { await navigator.clipboard.writeText(b.dataset.copy ?? b.closest('.code').querySelector('pre').textContent); b.dataset.done = ''; clearTimeout(t); t = setTimeout(() => delete b.dataset.done, 1400); }; }
 
 // The agent buttons open the app with a prompt typed in, and copy the same prompt in case the app doesn't open.
-const ask = (id) => `Run "npx skills add Clinton-Fola/voynich-plants -a ${id} -y", then use the voynich-plants skill to draw a hibiscus in the Voynich style.`;
+const ask = (id) => `Run "npx skills add Clinton-Fola/voynich-plants -a ${id} -y", then use the draw-voynich-plants skill to draw a hibiscus in the Voynich style.`;
 const LINK = {
   'claude-code': (q) => `claude-cli://open?q=${q}`,
   codex: (q) => `codex://new?prompt=${q}`,

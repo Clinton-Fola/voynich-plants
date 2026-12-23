@@ -1,7 +1,7 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { spawnSync } from 'node:child_process';
 import * as V from '../src/index.mjs';
-import poppy from '../skills/voynich-plants/examples/poppy.mjs';
+import poppy from '../skills/draw-voynich-plants/examples/poppy.mjs';
 import { bellstalk } from '../examples/bellstalk.mjs'; import { plate } from '../examples/foxglove.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url)), read = (f) => fs.readFileSync(path.join(root, f), 'utf8');
@@ -33,14 +33,14 @@ test('mistakes get a clear message', () => {
   fs.rmSync(dir, { recursive: true });
 });
 test('the skill is well formed and only mentions functions that exist', () => {
-  const skill = read('skills/voynich-plants/SKILL.md'), guide = read('skills/voynich-plants/references/drawing.md'), front = skill.match(/^---\n([\s\S]*?)\n---/)[1];
-  assert.match(front, /^name: voynich-plants$/m); assert.ok(front.match(/^description: (.*)$/m)[1].length <= 1024);
+  const skill = read('skills/draw-voynich-plants/SKILL.md'), guide = read('skills/draw-voynich-plants/references/drawing.md'), front = skill.match(/^---\n([\s\S]*?)\n---/)[1];
+  assert.match(front, /^name: draw-voynich-plants$/m); assert.ok(front.match(/^description: (.*)$/m)[1].length <= 1024);
   for (const m of guide.matchAll(/import \{ ([^}]+) \} from 'voynich-plants'/g)) for (const n of m[1].split(', ')) assert.ok(n in V, n);
   for (const m of guide.matchAll(/\bs\.(\w+)\(/g)) assert.ok(m[1] in V.Sheet.prototype, m[1]);
-  for (const f of ['references/drawing.md', 'examples/poppy.mjs']) { assert.ok(skill.includes(f)); read('skills/voynich-plants/' + f); }
+  for (const f of ['references/drawing.md', 'examples/poppy.mjs']) { assert.ok(skill.includes(f)); read('skills/draw-voynich-plants/' + f); }
 });
 test('the skill runs the same version as this package', () => {
-  const pins = [...read('skills/voynich-plants/SKILL.md').matchAll(/npx -y voynich-plants(\S*)/g)]; assert.ok(pins.length);
+  const pins = [...read('skills/draw-voynich-plants/SKILL.md').matchAll(/npx -y voynich-plants(\S*)/g)]; assert.ok(pins.length);
   for (const [, v] of pins) assert.equal(v, '@' + JSON.parse(read('package.json')).version);
 });
 test('a title can hold any characters', () => {

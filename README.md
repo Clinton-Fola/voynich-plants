@@ -79,13 +79,13 @@ const drawing = drawIn(document.querySelector('#plant'), plant);
 drawing.play(); // draw it again
 ```
 
-The [docs](https://voynich-plants.vercel.app/docs.html) cover the main functions. The skill's [drawing guide](skills/voynich-plants/references/drawing.md) lists all of them.
+The [docs](https://voynich-plants.vercel.app/docs.html) cover the main functions. The skill's [drawing guide](skills/draw-voynich-plants/references/drawing.md) lists all of them.
 
 ## What's in here
 
 | Folder | What it is |
 | --- | --- |
-| `skills/voynich-plants` | The skill, with a drawing guide and a poppy as a worked example |
+| `skills/draw-voynich-plants` | The skill, with a drawing guide and a poppy as a worked example |
 | `src` | The pen, brush, paper and shapes |
 | `bin` | The `voynich-plants` command |
 | `examples` | The eight plants above, plus Bellstalk and the foxglove from the website |
