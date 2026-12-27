@@ -93,4 +93,4 @@ The [docs](https://voynich-plants.vercel.app/docs.html) cover the main functions
 
 ## Licence
 
-The code and the eight example plants above are MIT licensed, so you can use them for anything, and what you draw is yours. Bellstalk and the foxglove are my own artwork: see [ARTWORK.md](ARTWORK.md). Fonts and other credits are in [CREDITS.md](CREDITS.md).
+The code and the eight example plants above are MIT licensed, so you can use them for anything, and what you draw is yours. Bellstalk, the foxglove and the 91 plants on the website's [Plants page](https://voynich-plants.vercel.app/plants.html) are my own artwork: see [ARTWORK.md](ARTWORK.md). Fonts and other credits are in [CREDITS.md](CREDITS.md).
