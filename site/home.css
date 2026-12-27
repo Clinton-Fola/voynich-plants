@@ -6,7 +6,7 @@ h1{font-size:48px;line-height:52px;letter-spacing:-.04em}
 @keyframes up{from{opacity:0;transform:translateY(10px)}}
 .pl{position:absolute;bottom:32px;height:calc(100% - 64px);border-radius:24px;transition:opacity .15s}
 #a{left:0;aspect-ratio:412/1335}#b{right:-48px;aspect-ratio:770/1640}
-.pl canvas{position:absolute;top:0;pointer-events:none}.pl[data-loose=true] svg{visibility:hidden}.pl[data-loose=false] canvas{visibility:hidden}
+.pl canvas{position:absolute;top:0;pointer-events:none}
 
 #try,#how{padding-top:96px;scroll-margin-top:-32px}#try h2,#how h2{text-align:center;margin-bottom:32px}#how h2{margin-bottom:16px}
 .tabs{position:relative;display:grid;grid-template-columns:repeat(3,112px);width:max-content;margin:0 auto 24px;padding:3px;border-radius:14px;background:var(--well);font-size:13px;line-height:20px;color:var(--ink-2)}.tabs button{position:relative;height:36px;border-radius:11px;font-weight:500;transition:color .15s}.tabs [aria-pressed=true]{color:var(--ink)}.tabs .pill{left:3px;top:3px;width:112px;height:36px;border-radius:11px}
