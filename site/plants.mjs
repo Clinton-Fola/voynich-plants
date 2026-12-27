@@ -1,7 +1,6 @@
 // The plants page: a few plants at a time, a filter, and the facts about the one you open.
-import { record, player } from '../src/animate.mjs';
-import { $, $$ } from './kit.mjs';
 import { feel } from './feel.mjs';
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, phone = matchMedia('(max-width: 640px)');
 const ALL = await (await fetch('site/plants/plants.json')).json(), slug = (p) => p.name.toLowerCase().replace(/[^a-z]+/g, '-');
 const stage = $('#stage'), icon = (d) => `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
@@ -39,7 +38,7 @@ const shut = () => { const was = open; open = null; render(); const i = $(`.card
 async function draw() {
   const me = ++run, p = open, box = $('.pic'), b = $('[data-draw]'); b.disabled = true; $('.pic .d')?.remove();
   try {
-    const { default: make } = await import(`./plants/code/${p.id}.mjs`); if (me !== run) return;
+    const [{ record, player }, { default: make }] = await Promise.all([import('../src/animate.mjs'), import(`./plants/code/${p.id}.mjs`)]); if (me !== run) return;
     const { svg, ev, duration } = record((Pen) => make(Pen).svg({ viewBox: p.box.join(' ') }), { scale: box.clientHeight / p.box[3], time: { start: .1, ink: 3.6, paint: 2.8, paintLead: .8, washDur: .6 } });
     const el = document.createElement('div'); el.className = 'd'; el.innerHTML = svg.replace(/ filter="url\(#\w+\)"/g, ''); box.append(el); box.dataset.drawing = ''; const seek = player(el, ev); seek(0);
     let t = 0, last = performance.now();
