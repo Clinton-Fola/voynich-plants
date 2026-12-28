@@ -79,7 +79,7 @@ const drawing = drawIn(document.querySelector('#plant'), plant);
 drawing.play(); // draw it again
 ```
 
-The [docs](https://voynich-plants.vercel.app/docs.html) cover the main functions. The skill's [drawing guide](skills/draw-voynich-plants/references/drawing.md) lists all of them.
+The [docs](https://voynich-plants.vercel.app/docs) cover the main functions. The skill's [drawing guide](skills/draw-voynich-plants/references/drawing.md) lists all of them.
 
 ## What's in here
 
@@ -93,4 +93,4 @@ The [docs](https://voynich-plants.vercel.app/docs.html) cover the main functions
 
 ## Licence
 
-The code and the eight example plants above are MIT licensed, so you can use them for anything, and what you draw is yours. Bellstalk, the foxglove and the 91 plants on the website's [Plants page](https://voynich-plants.vercel.app/plants.html) are my own artwork: see [ARTWORK.md](ARTWORK.md). Fonts and other credits are in [CREDITS.md](CREDITS.md).
+The code and the eight example plants above are MIT licensed, so you can use them for anything, and what you draw is yours. Bellstalk, the foxglove and the 91 plants on the website's [Plants page](https://voynich-plants.vercel.app/plants) are my own artwork: see [ARTWORK.md](ARTWORK.md). Fonts and other credits are in [CREDITS.md](CREDITS.md).
